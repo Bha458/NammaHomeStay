@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="20dp"
+    android:background="#FDFDF5">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Gen AI Assistant"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:textColor="#1565C0"
+        android:layout_marginBottom="10dp"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Use AI to generate smart replies for your guests."
+        android:textSize="14sp"
+        android:layout_marginBottom="20dp"/>
+
+    <EditText
+        android:id="@+id/etAIInput"
+        android:layout_width="match_parent"
+        android:layout_height="120dp"
+        android:hint="Paste guest message here (e.g., 'What is the check-in time?')"
+        android:gravity="top"
+        android:background="@android:color/white"
+        android:padding="15dp"
+        android:elevation="2dp"
+        android:inputType="textMultiLine"/>
+
+    <Button
+        android:id="@+id/btnGenerateAI"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="GENERATE AI REPLY"
+        android:layout_marginTop="20dp"
+        android:backgroundTint="#1565C0"
+        android:textColor="#FFFFFF"/>
+
+    <TextView
+        android:id="@+id/tvAIOutput"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="30dp"
+        android:padding="15dp"
+        android:textColor="#333333"
+        android:text="AI response will appear here..."
+        android:textStyle="italic"
+        android:background="#E3F2FD"
+        android:minHeight="100dp"/>
+
+    <Button
+        android:id="@+id/btnBackFromAI"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:layout_gravity="center"
+        android:text="Back to Dashboard"
+        style="@style/Widget.MaterialComponents.Button.TextButton"
+        android:textColor="#1565C0"/>
+
+</LinearLayout>

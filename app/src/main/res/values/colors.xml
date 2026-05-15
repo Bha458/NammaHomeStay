@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- The "Namma-HomeStay" Brand Colors -->
+    <color name="primary_green">#2E7D32</color>   <!-- Forest/Nature -->
+    <color name="dark_green">#1B5E20</color>      <!-- Text/Titles -->
+    <color name="eco_white">#FDFDF5</color>       <!-- Creamy Background -->
+    <color name="gray_text">#757575</color>       <!-- Subtitles -->
+    <color name="black">#000000</color>
+    <color name="white">#FFFFFF</color>
+</resources>
